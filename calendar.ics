@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bio2@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261201T135000
 DTEND;TZID=Europe/Zurich:20261201T152000
 SUMMARY:📝 Biologie: Biologie 2. Biotest: Zellteilung\, Genetik\, Mutati
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:deu2@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261202T074500
 DTEND;TZID=Europe/Zurich:20261202T091500
 SUMMARY:📝 Deutsch: DEU Prüfung Literaturepochen: Barock\, Aufklärung\
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eng3@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261204T112000
 DTEND;TZID=Europe/Zurich:20261204T125000
 SUMMARY:📝 Englisch: English Exam 4 (Units 5+6)
@@ -94,7 +94,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra3@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261207T074500
 DTEND;TZID=Europe/Zurich:20261207T091500
 SUMMARY:📝 Französisch: Französisch: CE + PE
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mat3@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261209T092500
 DTEND;TZID=Europe/Zurich:20261209T105500
 SUMMARY:📝 Mathematik: Mathe Prüfung 3: Quadr. Gleichungen\, Textaufgab
@@ -140,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wr2@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261215T130000
 DTEND;TZID=Europe/Zurich:20261215T143000
 SUMMARY:📝 Wirtschaft & Recht: Wirtschaft & Recht Prüfung 2: Mietrecht 
@@ -157,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:idpa2@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🏠 IDPA: IDPA Abgabe
@@ -167,7 +167,7 @@ URL:https://bm2hustle.github.io/#fach-idpa2
 END:VEVENT
 BEGIN:VEVENT
 UID:gp3@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;TZID=Europe/Zurich:20261218T135000
 DTEND;TZID=Europe/Zurich:20261218T152000
 SUMMARY:📝 Geschichte & Politik: GP Prüfung 3: Imperialismus + Vorausse
@@ -187,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra4@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📝 Französisch: Test de vocabulaire ch. 7–9
@@ -202,8 +202,31 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cp5@bm2hustle.github.io
+DTSTAMP:20261130T154354Z
+DTSTART;TZID=Europe/Zurich:20270111T112000
+DTEND;TZID=Europe/Zurich:20270111T125000
+SUMMARY:📝 Chemie/Physik: Chemie C5 + C6 (verschoben auf 11.1.27)
+DESCRIPTION:Prüfung\nStoff:\n- C5 + C6. Voraussetzungen: Atombau aus PSE\
+ , Lewisformeln\, molare Masse\, Stoffmengenkonzentration\, Molvolumen Gas
+  (22\,4 L/mol – nur Gase!)\n- Reaktionsgleichung: was man herauslesen k
+ ann + selbst aufstellen\n- Energiediagramm (Skizze/Worte)\, Katalysator u
+ nd seine Wirkung\n- Reaktionsgeschwindigkeit: Temperatur\, Verteilung\, K
+ onzentration\, Katalysator\n- 3 zwischenmolekulare Kräfte (stärkste/sch
+ wächste) vs. Kräfte im Molekül; Dipol aus räumlicher Struktur\n- Rech
+ nen: Stoffmengen aus Reaktionsgleichung (mol\, g\, L)\n- Siedepunkte mit 
+ zwischenmolekularen Kräften erklären\n- Glossar C5/C6\n- Hilfsmittel: P
+ SE + Taschenrechner\n\nLernen: https://bm2hustle.github.io/#fach-cp5
+URL:https://bm2hustle.github.io/#fach-cp5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Morgen: Chemie/Physik Prüfung
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fra5@bm2hustle.github.io
-DTSTAMP:20261128T084304Z
+DTSTAMP:20261130T154354Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📝 Französisch: Französisch: Application
