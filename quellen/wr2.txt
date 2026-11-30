@@ -1,0 +1,169 @@
+Wirtschaft & Recht Prüfung 2: Mietrecht + Familienrecht – Prüfung am 2026-12-15 (BM2)
+
+Prüfungsstoff:
+- Mietrecht (Skript Mietrecht, inkl. Kap. 5 Beendigung der Miete, Kap. 6 Mieterschutz)
+- Familienrecht
+
+Hinweis: Die folgende Lernzusammenfassung ist allgemein zum Schweizer Recht (OR und ZGB) geschrieben und ergänzt das WR-Skript. Massgebend für die Prüfung ist das Skript aus dem Unterricht.
+
+## Teil 1: Mietrecht (OR Art. 253–273c)
+
+Was ist ein Mietvertrag?
+ Der Vermieter überlässt dem Mieter eine Sache (z. B. Wohnung, Zimmer, Parkplatz) zum Gebrauch, der Mieter bezahlt dafür den Mietzins (OR 253). Der Vertrag ist formfrei – er gilt auch mündlich. Schriftlich ist aber sinnvoll (Beweis).
+ Beispiel: Nico zieht mit 20 in seine erste Wohnung. Er unterschreibt einen schriftlichen Mietvertrag und bekommt ein Übergabeprotokoll.
+
+Pflichten des Vermieters
+ - Die Sache zum vereinbarten Zeitpunkt in gebrauchstauglichem Zustand übergeben und so erhalten (OR 256).
+ - Grössere Mängel beheben und Reparaturen bezahlen.
+
+Pflichten des Mieters
+ - Mietzins und Nebenkosten pünktlich zahlen (OR 257).
+ - Sorgfältig mit der Sache umgehen und Rücksicht auf Nachbarn nehmen (OR 257f).
+ - Mängel dem Vermieter melden (OR 257g).
+ - Kleine Mängel selber beheben (OR 259): Dinge, die mit gewöhnlicher Reinigung oder kleinen Ausbesserungen behoben werden können (z. B. Duschschlauch, Glühbirne, verstopfter Siphon).
+
+Mietkaution (Sicherheitsleistung)
+ - Höchstens 3 Monatszinse bei Wohnungen (OR 257e).
+ - Muss auf einem Sperrkonto auf den Namen des Mieters bei einer Bank hinterlegt werden.
+
+Mängel an der Mietsache – Rechte des Mieters (OR 259a ff.)
+ - Beseitigung des Mangels verlangen.
+ - Herabsetzung (Reduktion) des Mietzinses für die Dauer des Mangels.
+ - Schadenersatz, wenn der Vermieter schuld ist.
+ - Hinterlegung des Mietzinses bei einer vom Kanton bezeichneten Stelle (OR 259g): Der Mieter muss dem Vermieter vorher schriftlich eine angemessene Frist setzen und die Hinterlegung androhen. Einfach nicht zahlen ist verboten!
+ Beispiel: Bei Lars fällt im Winter die Heizung aus. Er meldet es sofort. Wird nichts gemacht, kann er eine Frist setzen und danach den Mietzins hinterlegen – nicht einfach behalten.
+
+Zahlungsrückstand des Mieters (OR 257d)
+ Der Vermieter setzt schriftlich eine Zahlungsfrist von mindestens 30 Tagen und droht die Kündigung an. Zahlt der Mieter nicht, kann der Vermieter mit einer Frist von 30 Tagen auf Ende eines Monats kündigen.
+
+Mietzinserhöhung und Anfechtung
+ - Erhöhung nur mit amtlichem Formular, mindestens 10 Tage vor Beginn der Kündigungsfrist mitgeteilt und begründet (OR 269d).
+ - Missbräuchliche Mietzinse (übersetzter Ertrag) sind verboten (OR 269).
+ - Anfangsmietzins kann innert 30 Tagen nach Übernahme der Wohnung bei der Schlichtungsbehörde angefochten werden (OR 270), z. B. bei Wohnungsnot oder deutlicher Erhöhung gegenüber dem Vormieter.
+
+### Kap. 5: Beendigung der Miete
+
+Befristete Miete: endet ohne Kündigung am vereinbarten Datum.
+Unbefristete Miete: endet durch Kündigung.
+
+Kündigungsfristen (gelten für beide Seiten, OR 266a ff.)
+ Art   Frist   Termin
+ Wohnung   3 Monate   ortsüblicher Termin (wenn keiner: Ende einer dreimonatigen Mietdauer)
+ Geschäftsräume   6 Monate   ortsüblicher Termin
+ möbliertes Zimmer   2 Wochen   Ende einer einmonatigen Mietdauer
+ Wichtig: Massgebend ist, wann die Kündigung beim Empfänger ankommt, nicht wann sie abgeschickt wird.
+
+Form der Kündigung
+ - Immer schriftlich (OR 266l).
+ - Kündigt der Vermieter, muss er das amtliche Formular des Kantons benützen – sonst ist die Kündigung nichtig.
+ - Familienwohnung: Der Mieter kann nur mit ausdrücklicher Zustimmung des Ehepartners kündigen (OR 266m). Der Vermieter muss die Kündigung beiden Ehegatten separat zustellen (OR 266n).
+
+Ausserordentliche Kündigung
+ - Aus wichtigen Gründen (OR 266g), bei Zahlungsverzug (OR 257d), bei schwerer Verletzung der Sorgfaltspflicht (OR 257f), bei Konkurs des Mieters.
+
+Vorzeitige Rückgabe (ausserterminlicher Auszug, OR 264)
+ Will der Mieter früher ausziehen, muss er einen zumutbaren, zahlungsfähigen Nachmieter (Ersatzmieter) vorschlagen, der den Vertrag zu den gleichen Bedingungen übernimmt. Sonst schuldet er den Mietzins bis zum nächsten Kündigungstermin.
+ Beispiel: Nico bekommt nach der Lehre eine Stelle in einer anderen Stadt. Er sucht einen Ersatzmieter – dann muss er nicht bis zum offiziellen Termin weiterzahlen.
+
+Rückgabe der Wohnung (OR 267)
+ Der Mieter gibt die Wohnung im Zustand zurück, der sich aus dem vertragsgemässen Gebrauch ergibt. Normale Abnützung (z. B. etwas vergilbte Wände nach vielen Jahren) muss er nicht bezahlen, Schäden schon. Der Vermieter muss Mängel sofort bei der Abnahme melden (Abnahmeprotokoll).
+
+### Kap. 6: Mieterschutz
+
+Schutz vor missbräuchlicher Kündigung (OR 271 ff.)
+ Eine Kündigung ist anfechtbar, wenn sie gegen Treu und Glauben verstösst, z. B.:
+ - Rachekündigung, weil der Mieter seine Rechte geltend gemacht hat (z. B. Mängel gemeldet).
+ - Kündigung während eines Schlichtungs- oder Gerichtsverfahrens und bis 3 Jahre danach (Sperrfrist), wenn der Vermieter dort grösstenteils verloren hat.
+ - Kündigung, um eine Mietzinserhöhung durchzusetzen.
+
+Anfechtung der Kündigung
+ Innert 30 Tagen nach Empfang der Kündigung bei der Schlichtungsbehörde (OR 273). Das Verfahren ist kostenlos.
+
+Erstreckung des Mietverhältnisses (OR 272)
+ Wenn die Kündigung für den Mieter oder seine Familie eine Härte bedeutet (z. B. keine Ersatzwohnung, Krankheit, Kinder mitten im Schuljahr), kann die Miete verlängert werden: bei Wohnungen höchstens 4 Jahre, bei Geschäftsräumen höchstens 6 Jahre (OR 272b). Gesuch ebenfalls innert 30 Tagen an die Schlichtungsbehörde.
+
+Schlichtungsbehörde
+ Jeder Kanton hat Schlichtungsbehörden für Mietsachen. Sie versuchen eine Einigung zwischen Mieter und Vermieter. Kommt keine zustande, kann man ans Gericht.
+
+Merke: «30 Tage» kommt oft vor – Zahlungsfrist bei Verzug, Anfechtung der Kündigung, Anfechtung des Anfangsmietzinses. Typischer Prüfungsfehler: Mieter behält Mietzins einfach zurück statt ihn korrekt zu hinterlegen.
+
+## Teil 2: Familienrecht (ZGB Art. 90–456)
+
+Verlobung (ZGB 90)
+ Ein Eheversprechen. Daraus kann man nicht auf Eheschliessung klagen. Bei Auflösung können Geschenke zurückverlangt werden.
+
+Eheschliessung
+ - Voraussetzungen: mindestens 18 Jahre alt und urteilsfähig (ZGB 94), keine Ehehindernisse (z. B. nahe Verwandtschaft, bestehende Ehe).
+ - Vorbereitungsverfahren und Trauung beim Zivilstandsamt (nur die zivile Trauung ist rechtlich gültig).
+ - Seit 1. Juli 2022 gilt die «Ehe für alle»: auch gleichgeschlechtliche Paare können heiraten.
+
+Name und Bürgerrecht
+ Jede Person behält grundsätzlich ihren Namen. Das Paar kann aber einen gemeinsamen Familiennamen wählen (Ledigname der Frau oder des Mannes, ZGB 160). Jeder behält sein Kantons- und Gemeindebürgerrecht.
+
+Wirkungen der Ehe
+ - Ehegatten sorgen gemeinsam für das Wohl der Gemeinschaft und die Kinder (ZGB 159).
+ - Gemeinsamer Unterhalt der Familie, jeder nach seinen Kräften (Geld, Haushalt, Kinderbetreuung) (ZGB 163).
+ - Schutz der Familienwohnung (ZGB 169): Kündigen, Verkaufen nur mit Zustimmung des anderen Ehegatten. (→ Verbindung zum Mietrecht OR 266m!)
+ - Jeder Ehegatte vertritt die Gemeinschaft für die laufenden Bedürfnisse (ZGB 166).
+
+Güterrecht – wem gehört was?
+ Ordentlicher Güterstand: Errungenschaftsbeteiligung (ZGB 181, 196 ff.) – gilt automatisch, wenn kein Ehevertrag gemacht wird.
+ - Eigengut: was jemand in die Ehe mitbringt, Erbschaften, Schenkungen, Gegenstände zum persönlichen Gebrauch.
+ - Errungenschaft: was während der Ehe erarbeitet wird, z. B. Lohn und Ersparnisse daraus.
+ - Bei Auflösung (Scheidung, Tod) behält jeder sein Eigengut, der Vorschlag (Gewinn der Errungenschaft) wird hälftig geteilt.
+ Andere Güterstände nur mit Ehevertrag (öffentliche Beurkundung beim Notar):
+ - Gütergemeinschaft: fast alles gehört beiden gemeinsam.
+ - Gütertrennung: jeder behält sein Vermögen, nichts wird geteilt.
+ Beispiel: Herr Huber erbt während der Ehe 50 000 Franken von seiner Tante – das ist Eigengut. Sein erspartes Lohngeld ist Errungenschaft.
+
+Scheidung (ZGB 111 ff.)
+ - Auf gemeinsames Begehren (beide wollen die Scheidung; mit oder ohne vollständige Einigung über die Folgen).
+ - Auf Klage eines Ehegatten: nach mindestens 2 Jahren Getrenntleben (ZGB 114) oder wenn die Fortsetzung der Ehe unzumutbar ist (ZGB 115).
+ - Folgen: Teilung des Vermögens nach Güterrecht, Teilung der Pensionskassen-Guthaben (berufliche Vorsorge) aus der Ehezeit, allenfalls nachehelicher Unterhalt, Regelung für die Kinder.
+
+Kindesrecht
+ - Kindesverhältnis zur Mutter entsteht durch die Geburt; zum Vater durch die Ehe mit der Mutter, durch Anerkennung oder durch Gerichtsurteil (ZGB 252).
+ - Elterliche Sorge: Regelfall ist die gemeinsame elterliche Sorge, auch nach Scheidung und bei unverheirateten Eltern (ZGB 296 ff.).
+ - Unterhaltspflicht der Eltern bis zur Volljährigkeit (18), bei einer angemessenen Ausbildung (z. B. Lehre mit BM) auch darüber hinaus bis zum ordentlichen Abschluss, soweit zumutbar (ZGB 277).
+ - Kinder schulden den Eltern Gehorsam und Achtung; Eltern berücksichtigen die Meinung des Kindes, je älter es ist.
+ Beispiel: Opa Ernst erzählt, dass früher bei einer Scheidung fast immer die Mutter allein das Sorgerecht bekam. Heute ist die gemeinsame elterliche Sorge die Regel.
+
+Konkubinat (Zusammenleben ohne Trauschein)
+ Ist im Gesetz nicht speziell geregelt. Es gibt kein gesetzliches Erbrecht unter Konkubinatspartnern und keine automatische Teilung des Vermögens. Ein Konkubinatsvertrag und ein Testament sind sinnvoll.
+
+Eingetragene Partnerschaft
+ Seit der «Ehe für alle» (1.7.2022) können keine neuen eingetragenen Partnerschaften mehr geschlossen werden; bestehende können weiterlaufen oder in eine Ehe umgewandelt werden.
+
+## Begriffe
+- Mietzins: Entgelt für die Überlassung der Mietsache.
+- Kaution: Sicherheit für den Vermieter, max. 3 Monatszinse, auf Sperrkonto des Mieters.
+- Kleiner Mangel: mit Reinigung/kleiner Ausbesserung behebbar – Sache des Mieters.
+- Hinterlegung: Mietzins bei einer amtlichen Stelle einzahlen statt dem Vermieter, um Mängelbehebung durchzusetzen.
+- Kündigungstermin: Tag, an dem die Miete endet. Kündigungsfrist: Zeit zwischen Empfang der Kündigung und Termin.
+- Ersatzmieter: zumutbarer Nachmieter bei vorzeitigem Auszug.
+- Erstreckung: gerichtliche/behördliche Verlängerung der Miete bei Härtefall (Wohnung max. 4 Jahre).
+- Schlichtungsbehörde: kantonale Stelle für Mietstreitigkeiten, kostenlos.
+- Errungenschaftsbeteiligung: ordentlicher Güterstand.
+- Eigengut / Errungenschaft: Mitgebrachtes und Geerbtes / während der Ehe Erarbeitetes.
+- Elterliche Sorge: Recht und Pflicht der Eltern, für das Kind zu entscheiden.
+- Konkubinat: Paar lebt ohne Heirat zusammen.
+
+## Übungsfragen mit Lösung
+- Wie hoch darf die Mietkaution für eine Wohnung höchstens sein? → 3 Monatszinse (Auf Sperrkonto auf den Namen des Mieters.)
+- Muss ein Mietvertrag schriftlich sein? → Nein, er ist formfrei (Schriftlich ist aber besser als Beweis.)
+- Wer bezahlt einen tropfenden Wasserhahn (neue Dichtung)? → Der Mieter (Kleiner Mangel, OR 259.)
+- Die Heizung fällt aus und der Vermieter reagiert nicht. Darf der Mieter den Mietzins einfach nicht mehr zahlen? → Nein. Er muss eine Frist setzen, die Hinterlegung androhen und den Mietzins bei der amtlichen Stelle hinterlegen (Sonst droht Kündigung wegen Zahlungsverzug.)
+- Kündigungsfrist für eine Wohnung? → 3 Monate auf einen ortsüblichen Termin (Möbliertes Zimmer: 2 Wochen; Geschäftsraum: 6 Monate.)
+- Was braucht der Vermieter zwingend für eine gültige Kündigung? → Das amtliche Formular (Sonst ist die Kündigung nichtig.)
+- Was gilt bei der Kündigung einer Familienwohnung durch den Mieter? → Der Ehepartner muss ausdrücklich zustimmen (OR 266m / ZGB 169.)
+- Nico will 2 Monate vor dem Termin ausziehen. Was kann er tun? → Einen zumutbaren, zahlungsfähigen Ersatzmieter vorschlagen (OR 264.)
+- Innert welcher Frist kann man eine Kündigung anfechten? → 30 Tage ab Empfang, bei der Schlichtungsbehörde (OR 273.)
+- Wie lange kann eine Wohnungsmiete höchstens erstreckt werden? → 4 Jahre (Geschäftsräume 6 Jahre.)
+- Nennen Sie ein Beispiel für eine missbräuchliche Kündigung. → Rachekündigung, weil der Mieter einen Mangel gemeldet hat (Oder Kündigung, um eine Mietzinserhöhung durchzusetzen.)
+- Ab welchem Alter darf man in der Schweiz heiraten? → Ab 18 Jahren, urteilsfähig (ZGB 94.)
+- Welcher Güterstand gilt ohne Ehevertrag? → Errungenschaftsbeteiligung (ZGB 181.)
+- Gehört eine Erbschaft während der Ehe zur Errungenschaft? → Nein, zum Eigengut (Lohn und Ersparnisse daraus = Errungenschaft.)
+- Wann kann ein Ehegatte allein auf Scheidung klagen? → Nach 2 Jahren Getrenntleben oder bei Unzumutbarkeit (ZGB 114/115.)
+- Wie entsteht das Kindesverhältnis zum Vater? → Durch Ehe mit der Mutter, Anerkennung oder Urteil (ZGB 252.)
+- Bis wann müssen Eltern Unterhalt zahlen? → Bis 18, bei Erstausbildung bis zum ordentlichen Abschluss (ZGB 277.)
+- Erben Konkubinatspartner automatisch voneinander? → Nein, nur mit Testament (Kein gesetzliches Erbrecht.)
