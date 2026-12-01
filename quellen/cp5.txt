@@ -1,0 +1,143 @@
+Chemie C5 + C6 (verschoben auf 11.1.27) – Prüfung am 2027-01-11 (BM2)
+
+Prüfungsstoff:
+- C5 + C6. Voraussetzungen: Atombau aus PSE, Lewisformeln, molare Masse, Stoffmengenkonzentration, Molvolumen Gas (22,4 L/mol – nur Gase!)
+- Reaktionsgleichung: was man herauslesen kann + selbst aufstellen
+- Energiediagramm (Skizze/Worte), Katalysator und seine Wirkung
+- Reaktionsgeschwindigkeit: Temperatur, Verteilung, Konzentration, Katalysator
+- 3 zwischenmolekulare Kräfte (stärkste/schwächste) vs. Kräfte im Molekül; Dipol aus räumlicher Struktur
+- Rechnen: Stoffmengen aus Reaktionsgleichung (mol, g, L)
+- Siedepunkte mit zwischenmolekularen Kräften erklären
+- Glossar C5/C6
+- Hilfsmittel: PSE + Taschenrechner
+
+Hinweis: Die folgende Lernzusammenfassung ist allgemein geschrieben und ergänzt die Unterlagen C5/C6. Massgebend für die Prüfung sind die Unterlagen aus dem Unterricht.
+
+## Teil 1: Voraussetzungen
+
+Atombau aus dem PSE
+ - Ordnungszahl = Anzahl Protonen = Anzahl Elektronen (im neutralen Atom).
+ - Periode (Zeile) = Anzahl Schalen. Hauptgruppe (Spalte I–VIII) = Anzahl Valenzelektronen (Aussenelektronen).
+ - Beispiel: Sauerstoff O: Ordnungszahl 8, 2. Periode, VI. Hauptgruppe → 6 Valenzelektronen, bildet 2 Bindungen.
+
+Lewisformeln
+ - Jedes Atom will 8 Aussenelektronen (Oktettregel), Wasserstoff nur 2.
+ - Bindendes Elektronenpaar = Strich zwischen Atomen; freies (nicht bindendes) Elektronenpaar = Strich am Atom.
+ - Anzahl Bindungen: H 1, O 2, N 3, C 4, Halogene (F, Cl) 1.
+ - Beispiele: H2O (O mit 2 Bindungen und 2 freien Paaren), NH3 (N mit 3 Bindungen und 1 freien Paar), CO2 (O=C=O, zwei Doppelbindungen), CH4.
+
+Molare Masse M (g/mol)
+ - Aus dem PSE ablesen und zusammenzählen. Beispiel: M(H2O) = 2·1 + 16 = 18 g/mol; M(CO2) = 12 + 2·16 = 44 g/mol.
+ - Formel: n = m / M (n in mol, m in g).
+
+Stoffmengenkonzentration c (mol/L)
+ - c = n / V (V in Litern). Beispiel: 0,5 mol Kochsalz in 2 L Wasser → c = 0,25 mol/L.
+
+Molvolumen von Gasen
+ - Bei Normbedingungen (0 °C, 1013 hPa) nimmt 1 mol jedes Gases 22,4 L ein: V = n · 22,4 L/mol.
+ - Achtung: gilt NUR für Gase! Nicht für Wasser oder feste Stoffe.
+ Beispiel: Lars rechnet das Volumen von 1 mol flüssigem Wasser mit 22,4 L – falsch! 1 mol Wasser sind nur 18 g, also etwa 18 mL.
+
+## Teil 2: Reaktionsgleichungen
+
+Was man aus einer Reaktionsgleichung herauslesen kann
+ Beispiel: 2 H2 + O2 → 2 H2O
+ - Welche Stoffe reagieren (Edukte, links) und was entsteht (Produkte, rechts).
+ - Teilchenverhältnis bzw. Stoffmengenverhältnis: 2 mol H2 reagieren mit 1 mol O2 zu 2 mol H2O.
+ - Massenerhaltung: links und rechts gleich viele Atome jeder Sorte.
+ - Mit Aggregatzuständen (s, l, g, aq) auch, ob ein Stoff fest, flüssig, gasförmig oder gelöst ist.
+
+Reaktionsgleichung selbst aufstellen (in Schritten)
+ 1. Wortgleichung: Methan + Sauerstoff → Kohlenstoffdioxid + Wasser
+ 2. Formeln: CH4 + O2 → CO2 + H2O
+ 3. Ausgleichen mit Koeffizienten (Zahlen vorne), NIE die kleinen Indexzahlen ändern: CH4 + 2 O2 → CO2 + 2 H2O
+ 4. Kontrolle: C 1 = 1, H 4 = 4, O 4 = 4.
+ Merke: Sauerstoff, Wasserstoff, Stickstoff und die Halogene kommen als zweiatomige Moleküle vor (O2, H2, N2, Cl2).
+
+## Teil 3: Energiediagramm und Katalysator
+
+ - Jede Reaktion braucht zuerst eine Aktivierungsenergie (der «Hügel» im Diagramm), damit sie startet.
+ - Exotherm: Produkte haben weniger Energie als die Edukte → Energie wird frei (Wärme, Licht). Beispiel: Verbrennung.
+ - Endotherm: Produkte haben mehr Energie → Energie muss dauernd zugeführt werden.
+ - Reaktionsenergie (ΔH) = Höhenunterschied zwischen Edukten und Produkten (negativ bei exotherm).
+ Katalysator
+ - Senkt die Aktivierungsenergie (der Hügel wird niedriger), dadurch läuft die Reaktion schneller.
+ - Wird selbst nicht verbraucht und ist am Schluss unverändert vorhanden.
+ - Ändert die Reaktionsenergie NICHT (Start- und Endniveau bleiben gleich).
+ - Beispiele: Autokatalysator, Enzyme im Körper.
+ Beispiel: Nico denkt beim Fussball: Der Katalysator ist wie ein Tunnel durch den Hügel – das Ziel liegt gleich tief, aber der Weg ist leichter.
+
+## Teil 4: Reaktionsgeschwindigkeit
+
+ Teilchen müssen zusammenstossen (mit genug Energie), damit sie reagieren. Mehr wirksame Zusammenstösse = schnellere Reaktion.
+ - Temperatur höher → Teilchen schneller, mehr und stärkere Zusammenstösse → schneller (Faustregel: +10 °C ≈ doppelt so schnell).
+ - Verteilung (Zerteilungsgrad) feiner → grössere Oberfläche → schneller. Beispiel: Mehlstaub brennt explosionsartig, ein Holzklotz nur langsam.
+ - Konzentration höher → mehr Teilchen im gleichen Raum → mehr Zusammenstösse → schneller.
+ - Katalysator → tiefere Aktivierungsenergie → mehr Zusammenstösse sind wirksam → schneller.
+
+## Teil 5: Kräfte im Molekül und zwischen Molekülen
+
+Kräfte IM Molekül (intramolekular)
+ - Atombindung (Elektronenpaarbindung): sehr stark. Wird beim Sieden NICHT gebrochen.
+
+Polare Bindung und Dipol
+ - Elektronegativität (EN): wie stark ein Atom Elektronen anzieht. Grosser EN-Unterschied → polare Bindung (Teilladungen δ+ und δ−).
+ - Ob ein ganzes Molekül ein Dipol ist, hängt von der räumlichen Struktur ab: Wenn die Teilladungen sich nicht aufheben → Dipol.
+ - H2O ist gewinkelt → Dipol. NH3 ist pyramidenförmig → Dipol. CO2 ist linear → Ladungen heben sich auf → kein Dipol, obwohl die Bindungen polar sind. CH4 ist tetraedrisch und unpolar.
+
+Die 3 zwischenmolekularen Kräfte (zwischen Molekülen), von schwach nach stark
+ 1. Van-der-Waals-Kräfte (London-Kräfte): am schwächsten, wirken zwischen allen Molekülen; grösser bei grösseren Molekülen (mehr Elektronen, grössere Oberfläche).
+ 2. Dipol-Dipol-Kräfte: zwischen Dipol-Molekülen; das δ+ Ende des einen zieht das δ− Ende des anderen an.
+ 3. Wasserstoffbrücken: am stärksten; wenn H direkt an F, O oder N gebunden ist und auf ein freies Elektronenpaar eines F, O oder N im Nachbarmolekül trifft. Beispiel: Wasser, Ammoniak, Alkohole.
+ Merke: Alle zwischenmolekularen Kräfte sind viel schwächer als die Atombindung im Molekül.
+
+## Teil 6: Siedepunkte erklären
+
+ Beim Sieden werden die Moleküle voneinander getrennt – es werden nur die zwischenmolekularen Kräfte überwunden, nicht die Bindungen im Molekül.
+ - Stärkere zwischenmolekulare Kräfte → höherer Siedepunkt.
+ - Beispiel: Wasser (H2O, 18 g/mol) siedet bei 100 °C, Methan (CH4, 16 g/mol) bei −162 °C. Fast gleich schwer, aber Wasser hat Wasserstoffbrücken, Methan nur schwache Van-der-Waals-Kräfte.
+ - Bei ähnlichen Kräften: grösseres Molekül → stärkere Van-der-Waals-Kräfte → höherer Siedepunkt (z. B. Methan < Ethan < Propan < Butan).
+ Typischer Prüfungsaufbau: 1. Lewisformel zeichnen, 2. räumliche Struktur und Dipol bestimmen, 3. stärkste zwischenmolekulare Kraft nennen, 4. Siedepunkte vergleichen und begründen.
+ Beispiel: Mia fasst zusammen: «Beim Sieden geht nie das Molekül kaputt – nur der Zusammenhalt zwischen den Molekülen.»
+
+## Teil 7: Rechnen mit Reaktionsgleichungen (mol, g, L)
+
+ Schritte («Brücke über mol»):
+ 1. Ausgeglichene Reaktionsgleichung aufschreiben.
+ 2. Gegebene Grösse in mol umrechnen (n = m/M oder n = V/22,4 L/mol).
+ 3. Mit dem Verhältnis der Koeffizienten auf den gesuchten Stoff umrechnen.
+ 4. mol zurück in g (m = n·M) oder L (V = n·22,4 L/mol, nur für Gase).
+ Beispiel 1: Wie viel Wasser entsteht aus 8 g Wasserstoff? 2 H2 + O2 → 2 H2O. n(H2) = 8 g / 2 g/mol = 4 mol. Verhältnis H2 : H2O = 2 : 2 → 4 mol H2O. m = 4 mol · 18 g/mol = 72 g.
+ Beispiel 2: Wie viel Liter CO2 entstehen beim Verbrennen von 32 g Methan? CH4 + 2 O2 → CO2 + 2 H2O. n(CH4) = 32/16 = 2 mol → 2 mol CO2 → V = 2 · 22,4 = 44,8 L.
+ Beispiel 3: Wie viel Sauerstoff (in g) braucht man dafür? 2 mol CH4 brauchen 4 mol O2 → m = 4 · 32 g/mol = 128 g.
+
+## Begriffe
+- Edukt / Produkt: Ausgangsstoff / entstandener Stoff einer Reaktion
+- Koeffizient: Zahl vor der Formel, gibt das Stoffmengenverhältnis an
+- Stoffmenge n: Menge in mol (1 mol ≈ 6,022·10^23 Teilchen)
+- Molare Masse M: Masse von 1 mol in g/mol
+- Molvolumen: 22,4 L/mol bei Normbedingungen, nur für Gase
+- Stoffmengenkonzentration c: n/V in mol/L
+- Aktivierungsenergie: Energie, die nötig ist, damit eine Reaktion startet
+- Exotherm / endotherm: gibt Energie ab / nimmt Energie auf
+- Katalysator: senkt die Aktivierungsenergie, wird nicht verbraucht
+- Reaktionsgeschwindigkeit: wie schnell Edukte zu Produkten werden
+- Elektronegativität: Mass dafür, wie stark ein Atom Bindungselektronen anzieht
+- Dipol: Molekül mit positivem und negativem Ende
+- Van-der-Waals-Kräfte: schwächste zwischenmolekulare Kraft
+- Dipol-Dipol-Kräfte: Anziehung zwischen Dipolmolekülen
+- Wasserstoffbrücke: stärkste zwischenmolekulare Kraft (H an F, O, N)
+
+## Übungsfragen mit Lösung
+1. Wie viele Valenzelektronen hat Stickstoff und wie viele Bindungen bildet er? – 5 Valenzelektronen, 3 Bindungen (plus 1 freies Elektronenpaar).
+2. Berechne die molare Masse von CO2. – 12 + 2·16 = 44 g/mol.
+3. Darf man für 1 mol Wasser (flüssig) 22,4 L einsetzen? – Nein, das Molvolumen gilt nur für Gase.
+4. Gleiche aus: Al + O2 → Al2O3. – 4 Al + 3 O2 → 2 Al2O3.
+5. Was macht ein Katalysator im Energiediagramm? – Er senkt die Aktivierungsenergie; die Reaktionsenergie bleibt gleich.
+6. Nenne vier Faktoren, welche die Reaktionsgeschwindigkeit erhöhen. – Höhere Temperatur, feinere Verteilung, höhere Konzentration, Katalysator.
+7. Warum ist CO2 kein Dipol, H2O aber schon? – CO2 ist linear, die Teilladungen heben sich auf; H2O ist gewinkelt.
+8. Ordne die zwischenmolekularen Kräfte von schwach nach stark. – Van-der-Waals < Dipol-Dipol < Wasserstoffbrücken.
+9. Warum hat Wasser einen viel höheren Siedepunkt als Methan? – Wasser bildet Wasserstoffbrücken, Methan hat nur Van-der-Waals-Kräfte.
+10. Wie viel g Wasser entstehen aus 4 g Wasserstoff? – 2 mol H2 → 2 mol H2O → 36 g.
+11. Wie viel Liter CO2 entstehen aus 16 g Methan? – 1 mol CH4 → 1 mol CO2 → 22,4 L.
+12. Welche Kräfte werden beim Sieden überwunden? – Nur die zwischenmolekularen Kräfte, nicht die Atombindungen.
