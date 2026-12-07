@@ -29,7 +29,7 @@ const past=D.exams.filter(e=>e.date<TODAY&&e.date>=PAST_FROM&&!/Hausaufgabe|Term
 const HUB=Object.assign({updated:TODAY,subjects,exams,games,theory,videos,past},extra);
 let js='/* BM2 Hustle – Daten (automatisch erzeugt mit tools/build-hub-data.js) */\nwindow.HUB='+JSON.stringify(HUB).replace(/</g,'\\u003c')+';\n';
 // Keine persönlichen Details von Robin auf der Seite (Figuren sind erfunden)
-js=js.replace(/Unihockey-Schuss/g,'Penalty schiessen').replace(/Unihockey/g,'Fussball').replace(/Zimmermann/g,'Elektriker');
+js=js.replace(/à l'unihockey/g,'au foot').replace(/l'unihockey/g,'le foot').replace(/Rapperswil/g,'Winterthour').replace(/Unihockey-Schuss/g,'Penalty schiessen').replace(/Unihockey/g,'Fussball').replace(/Zimmermann/g,'Elektriker');
 fs.writeFileSync(path.join(__dirname,'..','hub-data.js'),js);
 console.log('hub-data.js:',exams.length,'Termine,',Object.keys(games).length,'mit Übungen,',Object.keys(theory).length,'mit Theorie');
 
