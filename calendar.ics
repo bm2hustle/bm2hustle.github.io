@@ -25,30 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fra3@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
-DTSTART;TZID=Europe/Zurich:20261207T074500
-DTEND;TZID=Europe/Zurich:20261207T091500
-SUMMARY:📝 Französisch: Französisch: CE + PE
-DESCRIPTION:Prüfung\nStoff:\n- PÉ: Brief/E-Mail ca. 160 Wörter\, 1 von 
- 3 Themen (z. B. Sport\, zu Fuss oder Velo)\, eigene Erfahrung im passé c
- omposé\, Begrüssung + Abschied\, 15 P. Inhalt + 15 P. Sprache\n- CÉ: Z
- eitungsartikel\, Antworten chronologisch im Text\, Wortschatz frei (Beisp
- iel in OneNote bei CÉ + Voci-Liste)\n- Wörterbuch erlaubt (Schreiben + 
- Lesen)\n- Compréhension écrite (CÉ)\n- Production écrite (PÉ)\n- Emp
- loi passé composé / imparfait (u. 26)\n- Vokabeln Kap. 7–8 (laut Seme
- sterplan im Unterricht)\n- Oscar et la dame rose (Lektüre)\n\nLernen: ht
- tps://bm2hustle.github.io/#fach-fra3
-URL:https://bm2hustle.github.io/#fach-fra3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Französisch Prüfung
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mat3@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;TZID=Europe/Zurich:20261209T092500
 DTEND;TZID=Europe/Zurich:20261209T105500
 SUMMARY:📝 Mathematik: Mathe Prüfung 3: Quadr. Gleichungen\, Textaufgab
@@ -77,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eng3@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:📝 Englisch: English Exam 4 (Units 5+6)
@@ -101,7 +79,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wr2@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;TZID=Europe/Zurich:20261215T130000
 DTEND;TZID=Europe/Zurich:20261215T143000
 SUMMARY:📝 Wirtschaft & Recht: Wirtschaft & Recht Prüfung 2: Mietrecht 
@@ -118,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:idpa2@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🏠 IDPA: IDPA Abgabe
@@ -128,7 +106,7 @@ URL:https://bm2hustle.github.io/#fach-idpa2
 END:VEVENT
 BEGIN:VEVENT
 UID:gp3@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;TZID=Europe/Zurich:20261218T135000
 DTEND;TZID=Europe/Zurich:20261218T152000
 SUMMARY:📝 Geschichte & Politik: GP Prüfung 3: Imperialismus + Vorausse
@@ -148,7 +126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra4@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📝 Französisch: Test de vocabulaire ch. 7–9
@@ -164,7 +142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cp5@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;TZID=Europe/Zurich:20270111T112000
 DTEND;TZID=Europe/Zurich:20270111T125000
 SUMMARY:📝 Chemie/Physik: Chemie C5 + C6 (verschoben auf 11.1.27)
@@ -187,7 +165,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra5@bm2hustle.github.io
-DTSTAMP:20261207T111657Z
+DTSTAMP:20261208T111652Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📝 Französisch: Französisch: Application
