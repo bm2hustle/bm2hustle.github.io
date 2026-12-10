@@ -25,37 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mat3@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
-DTSTART;TZID=Europe/Zurich:20261209T092500
-DTEND;TZID=Europe/Zurich:20261209T105500
-SUMMARY:📝 Mathematik: Mathe Prüfung 3: Quadr. Gleichungen\, Textaufgab
- en\, Datenanalyse
-DESCRIPTION:Prüfung\nStoff:\n- Kap. 10: 2 Grundformen (S.107)\n- 10.1 Rei
- nquadratische Gleichungen (S.107–108\, Aufg. S.108: 1–4)\n- 10.2.1 Fa
- ktorzerlegung (S.109)\n- 10.2.2 abc-Formel + Diskriminante (S.109–110) 
- – ein Muss!\n- Aufgaben S.111: 1–7 und 9 (nicht 8\, 10)\n- 10.4 Texta
- ufgaben: Zahlenrätsel S.117–118: 1–27\, Mischungs-/Leistungsaufgaben
-  S.121–122: 1–14\n- 5.6 Textaufgaben (lineare Gl.): Zahlenrätsel S.4
- 0: 1–12\, Mischungsrechnen S.47–48: 1–16\, Arbeit und Leistung S.51
- –52\n- 9.4 Textaufgaben (Gleichungssysteme): Zahlenrätsel S.92: 1–14
- \, Mischungsrechnen S.96: 1–7\, Arbeit und Leistung S.102: 1–4\n- Kap
- . 16 Datenanalyse (SOL\, S.168–206): Merkmalsarten\, absolute/relative 
- Häufigkeit\, Säulen-/Kreisdiagramm\, Histogramm\, Mittelwert\, Median\,
-  Modus\, Spannweite\, Standardabweichung\, Quartile\, Boxplot\, Ausreisse
- r\n- Fällt weg: 10.2.3 Quadr. Ergänzung\, 10.2.4 Vieta\, 10.3 Wurzelgle
- ichungen\, S.119–120 Prozent/Zins\n\nLernen: https://bm2hustle.github.i
- o/#fach-mat3
-URL:https://bm2hustle.github.io/#fach-mat3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Mathematik Prüfung
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:eng3@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:📝 Englisch: English Exam 4 (Units 5+6)
@@ -79,14 +50,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wr2@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;TZID=Europe/Zurich:20261215T130000
 DTEND;TZID=Europe/Zurich:20261215T143000
 SUMMARY:📝 Wirtschaft & Recht: Wirtschaft & Recht Prüfung 2: Mietrecht 
  + Familienrecht
 DESCRIPTION:Prüfung\nStoff:\n- Mietrecht (Skript Mietrecht\, inkl. Kap. 5
-  Beendigung der Miete\, Kap. 6 Mieterschutz)\n- Familienrecht\n\nLernen: 
- https://bm2hustle.github.io/#fach-wr2
+  Beendigung der Miete\, Kap. 6 Mieterschutz)\n- Familienrecht Kap. 1: For
+ men des Zusammenlebens\, Ehe für alle\n- Familienrecht Kap. 2: Konkubina
+ t – Vertrag\, Vor- und Nachteile (OR 530–551)\n- Familienrecht Kap. 3
+ : Ehe – Voraussetzungen\, Ehehindernisse\, Name\, Wirkungen\, Haftung (
+ ZGB 90 ff.\, 96–98\, 105\, 159–170)\n- Familienrecht Kap. 4: Güterre
+ cht – Güterstände\, Eigengut/Errungenschaft\, güterrechtliche Ausein
+ andersetzung rechnen (ZGB 181 ff.\, 196–205)\n- Familienrecht Kap. 5: E
+ hescheidung – Verfahren und Folgen (ZGB 111 ff.\, 119–125\, 172 ff.)\
+ n- Kap. 6 Erbrecht (ZGB 457 ff.) steht nur im Inhaltsverzeichnis des Skri
+ pts – ob es an der Prüfung kommt\, ist offen\n\nLernen: https://bm2hus
+ tle.github.io/#fach-wr2
 URL:https://bm2hustle.github.io/#fach-wr2
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -96,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:idpa2@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🏠 IDPA: IDPA Abgabe
@@ -106,7 +86,7 @@ URL:https://bm2hustle.github.io/#fach-idpa2
 END:VEVENT
 BEGIN:VEVENT
 UID:gp3@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;TZID=Europe/Zurich:20261218T135000
 DTEND;TZID=Europe/Zurich:20261218T152000
 SUMMARY:📝 Geschichte & Politik: GP Prüfung 3: Imperialismus + Vorausse
@@ -126,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra4@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📝 Französisch: Test de vocabulaire ch. 7–9
@@ -142,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cp5@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;TZID=Europe/Zurich:20270111T112000
 DTEND;TZID=Europe/Zurich:20270111T125000
 SUMMARY:📝 Chemie/Physik: Chemie C5 + C6 (verschoben auf 11.1.27)
@@ -165,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra5@bm2hustle.github.io
-DTSTAMP:20261208T111652Z
+DTSTAMP:20261210T181534Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📝 Französisch: Französisch: Application
