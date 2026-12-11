@@ -99,5 +99,47 @@
    "Lernziele kommen evtl. noch in OneNote"
   ],
   "unsure": false
+ },
+ {
+  "id": "mat4",
+  "subj": "MAT",
+  "date": "2027-01-20",
+  "time": null,
+  "type": "schriftlich",
+  "title": "Mathe Prüfung 4: Potenzen und Wurzeln",
+  "topics": [
+   "Kap. 11.1 (S. 123–124): Addition und Subtraktion von Potenzen mit ganzen Exponenten",
+   "Kap. 11.2 (S. 125–130): Potenzgesetze I–III (wichtig!)",
+   "Kap. 11.2.1 (S. 129): Zusammenfassung / Formelsammlung",
+   "Kap. 12 (S. 131): Wurzeln als Potenzen mit gebrochenem Exponenten – umschreiben lernen",
+   "Kap. 12.1: Wurzelgesetze I–III (fakultativ) – Aufgaben in Potenzen umschreiben",
+   "Übungen: S. 124: 1–3, 5–7 · S. 126: 1–6 · S. 128: 1–5, 7 · S. 130: 8–13 · S. 132: 1–3 · S. 134: 4–8 · S. 136: 9–12 (je mind. 3 Teilaufgaben bis zur nächsten Lektion)"
+  ],
+  "material": [
+   "Potenzen_Wurzeln_Uebersicht_Pruefungsstoff.pdf",
+   "Lehrmittel Kap. 11–12 (S. 123–140)",
+   "Potenzen_Praesentation.ppt",
+   "Ein_Googol.pdf",
+   "Online-Links im OneNote"
+  ],
+  "unsure": false
+ },
+ {
+  "id": "mat4ha",
+  "subj": "MAT",
+  "date": "2026-12-15",
+  "time": "07:30",
+  "type": "Abgabe",
+  "title": "Mathe Hausaufgabe: Potenzen",
+  "topics": [
+   "S. 124: 1–7 (ohne Nr. 4)",
+   "S. 126: 1–6",
+   "S. 127: 1–7 (ohne Nr. 6)",
+   "Auswahl nach eigenem Ermessen, Fragen in den Unterricht bringen"
+  ],
+  "material": [
+   "Teams-Aufgabe «Mathe: Potenzen» (fällig Di 15.12. 07:30)"
+  ],
+  "unsure": false
  }
 ]
