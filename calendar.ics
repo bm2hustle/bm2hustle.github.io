@@ -25,38 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:idpa2@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:🏠 IDPA: IDPA Abgabe
-DESCRIPTION:Abgabe\nStoff:\n- Arbeit fertig + Korrekturlesen (14.12.)\n\nL
- ernen: https://bm2hustle.github.io/#fach-idpa2
-URL:https://bm2hustle.github.io/#fach-idpa2
-END:VEVENT
-BEGIN:VEVENT
-UID:gp3@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
-DTSTART;TZID=Europe/Zurich:20261218T135000
-DTEND;TZID=Europe/Zurich:20261218T152000
-SUMMARY:📝 Geschichte & Politik: GP Prüfung 3: Imperialismus + Vorausse
- tzungen 1. Weltkrieg
-DESCRIPTION:Prüfung\nStoff:\n- Imperialismus: Begriff\, Ursachen\, Zusamm
- enhang mit Industrialisierung\n- Ideologie: Sozialdarwinismus\, «White M
- an's Burden»\, mission civilisatrice\n- Race to Africa – europäische 
- Konkurrenz\n- Vom Imperialismus zum 1. Weltkrieg\n- Neue Staaten\, Flotte
- nrüstung\, Bündnissysteme\, Pulverfass Balkan\n- Quellen + Karikaturen 
- zum Imperialismus deuten\n\nLernen: https://bm2hustle.github.io/#fach-gp3
-URL:https://bm2hustle.github.io/#fach-gp3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Morgen: Geschichte & Politik Prüfung
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fra4@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
+DTSTAMP:20261221T111633Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:📝 Französisch: Test de vocabulaire ch. 7–9
@@ -72,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cp5@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
+DTSTAMP:20261221T111633Z
 DTSTART;TZID=Europe/Zurich:20270111T112000
 DTEND;TZID=Europe/Zurich:20270111T125000
 SUMMARY:📝 Chemie/Physik: Chemie C5 + C6 (verschoben auf 11.1.27)
@@ -95,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fra5@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
+DTSTAMP:20261221T111633Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:📝 Französisch: Französisch: Application
@@ -110,7 +80,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mat4@bm2hustle.github.io
-DTSTAMP:20261218T095213Z
+DTSTAMP:20261221T111633Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:📝 Mathematik: Mathe Prüfung 4: Potenzen und Wurzeln
